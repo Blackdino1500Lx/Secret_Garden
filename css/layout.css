@@ -626,6 +626,18 @@
   .hero-actions .btn { width: 100%; }
 }
 
+/* Crédito del desarrollador */
+.footer-credito {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+.footer-credito:hover {
+  color: var(--sg-rosa-claro);
+}
+
 /* Enlace discreto al panel admin */
 .footer-admin-link {
   color: inherit;
